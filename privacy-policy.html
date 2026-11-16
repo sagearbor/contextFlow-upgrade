@@ -27,72 +27,68 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: February 2026</p>
+<p><em>Last updated: November 2026</em></p>
+<p>ContextFlow ("the Extension") is a browser extension that reads web pages with AI to give summaries, comprehension quizzes and risk flags, and, as an experimental feature, checks statements on news articles and videos against web sources ("Truth check"). This policy explains what the Extension does with data.</p>
 
-<p>ContextFlow ("the Extension") is a browser extension that analyzes web page content using AI to provide summaries, comprehension quizzes, and risk flags. This Privacy Policy explains how the Extension handles your data.</p>
-
-<h2>1. Data We Collect</h2>
-<p>ContextFlow processes the following data:</p>
+<h2>1. What the Extension reads</h2>
 <ul>
-  <li><strong>Page text content:</strong> When you visit a web page with ContextFlow enabled, the Extension reads the visible text content of the page for analysis. This content is processed locally and sent to an AI language model API for analysis.</li>
-  <li><strong>API keys:</strong> If you use the free tier (BYOK), your OpenAI API key is stored locally in your browser using Chrome's storage API. It is never sent to our servers.</li>
-  <li><strong>Usage statistics:</strong> The Extension tracks the number of pages analyzed and tokens used per day, stored locally in your browser for displaying usage information.</li>
-  <li><strong>License information:</strong> If you subscribe to a paid plan, your license key, email address, and subscription tier are stored locally.</li>
+<li><strong>Page text.</strong> When ContextFlow is on, it reads the visible text of the page you are viewing, and the captions of a video where there are any.</li>
+<li><strong>Your settings, licence and usage counts</strong>, stored in your browser.</li>
+<li><strong>An API key</strong>, only if you choose to use your own. It is stored in your browser and sent only to the AI provider you chose.</li>
 </ul>
 
-<h2>2. How We Use Your Data</h2>
+<h2>2. What is sent to our servers</h2>
+<p>If you use a ContextFlow account (free trial or paid plan) rather than your own API key:</p>
 <ul>
-  <li><strong>Page analysis:</strong> Text content from web pages is sent directly from your browser to the AI provider's API (e.g., OpenAI) for generating summaries, quizzes, and risk flags. This data is not routed through our servers.</li>
-  <li><strong>License validation:</strong> When activating a license key, the key is sent to our validation endpoint to verify your subscription status. Only the license key is transmitted; no page content or browsing data is sent.</li>
-  <li><strong>Cached analyses:</strong> Analysis results are cached locally in your browser to avoid redundant API calls. You can clear this cache at any time through the Extension settings.</li>
+<li><strong>The text of the page being analysed</strong>, its web address and title, so that our server can ask an AI model for the summary, or run the Truth check.</li>
+<li><strong>A random install identifier</strong> created by the Extension, your licence key if you have one, and your IP address as seen by our server. These are used to apply usage and spending limits and to prevent abuse.</li>
+</ul>
+<p>If you use your own API key, page text goes directly from your browser to the AI provider you chose and is not sent to our servers.</p>
+
+<h2>3. What we store on our servers</h2>
+<ul>
+<li><strong>Results for public pages, shared between users.</strong> For a page that appears to be public, we save the summary, and for the Truth check: the page's address and title, the statements that were checked (word for word), the outcome for each, what the AI models answered, the searches that were run, and short quotes and passages from the public source pages that were read. Other users who visit the same page are shown these saved results, so the work is not repeated.</li>
+<li><strong>These results are not linked to you.</strong> We do not record which user or device caused a page to be checked alongside its results.</li>
+<li><strong>Pages that do not appear to be public</strong> (for example pages behind a login on a company site) are not saved to the shared store.</li>
+<li><strong>Social-media posts.</strong> A public post is treated like any public page. For a post we cannot open without logging in, we save the statement and the evidence but not the post's address or author.</li>
+<li><strong>Usage counters</strong> per install identifier, licence and IP address, to enforce limits.</li>
+<li><strong>Account records</strong> for paid plans: your email address, licence and subscription status.</li>
 </ul>
 
-<h2>3. Data We Do NOT Collect</h2>
+<h2>4. Other companies involved</h2>
 <ul>
-  <li>We do not collect or store your browsing history.</li>
-  <li>We do not collect or store the content of pages you visit on our servers.</li>
-  <li>We do not use cookies or tracking pixels.</li>
-  <li>We do not sell, rent, or share any user data with third parties.</li>
-  <li>We do not collect analytics, telemetry, or crash reports.</li>
+<li><strong>AI model providers.</strong> Page text and statements are sent to AI models to produce results. Depending on the feature and settings these are provided by OpenAI, Anthropic, Google and DeepSeek, in some cases through OpenRouter (openrouter.ai), which passes requests to those providers. Each provider's own terms apply to what it does with the text.</li>
+<li><strong>Web search.</strong> For the Truth check, a short search phrase written from the statement is sent to Serper (serper.dev), a web-search service, and the public pages it returns are fetched by our server.</li>
+<li><strong>Hosting.</strong> Our servers and database run on Google Cloud (Firebase).</li>
+<li><strong>Payments.</strong> Stripe processes payments. We never see or store your card details.</li>
 </ul>
 
-<h2>4. Third-Party Services</h2>
-<p>The Extension sends page text content to AI language model providers for analysis. The specific provider depends on your configuration:</p>
+<h2>5. What we do not do</h2>
 <ul>
-  <li><strong>OpenAI</strong> (api.openai.com) — default provider. Subject to <a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI's Privacy Policy</a>. OpenAI states that API inputs are not used to train models.</li>
-  <li><strong>Anthropic</strong> (api.anthropic.com) — optional alternative.</li>
-  <li><strong>OpenRouter</strong> (openrouter.ai) — optional alternative for non-US models.</li>
-</ul>
-<p>For payment processing, we use <strong>Stripe</strong>, subject to <a href="https://stripe.com/privacy" target="_blank">Stripe's Privacy Policy</a>. Stripe collects payment information directly; we never see or store your credit card details.</p>
-
-<h2>5. Data Storage</h2>
-<p>All data is stored locally in your browser using Chrome's storage APIs:</p>
-<ul>
-  <li><code>chrome.storage.sync</code> — settings, license info, usage stats (synced across your Chrome browsers)</li>
-  <li><code>chrome.storage.local</code> — cached page analyses (local to this device, up to 10 MB)</li>
-</ul>
-<p>No data is stored on our servers. The only server communication is license key validation and Stripe payment processing.</p>
-
-<h2>6. Your Rights</h2>
-<ul>
-  <li><strong>Access:</strong> All your data is stored locally in your browser. You can view it via Chrome DevTools (Application → Storage).</li>
-  <li><strong>Deletion:</strong> You can delete all Extension data by: (1) clearing the cache via Extension Settings, (2) removing the Extension, or (3) clearing Chrome's extension storage.</li>
-  <li><strong>Portability:</strong> You can export cached analyses as a JSON file from the Extension settings.</li>
-  <li><strong>Opt-out:</strong> You can disable the Extension at any time using the master toggle in the popup. When disabled, no data is collected or processed.</li>
+<li>We do not sell or rent data, and we do not use it for advertising.</li>
+<li>We do not keep a history of the pages you visit. A page is sent to our servers only when it is analysed or checked.</li>
+<li>We do not use cookies or tracking pixels.</li>
 </ul>
 
-<h2>7. Data Security</h2>
-<p>API keys are stored in Chrome's encrypted storage and transmitted only to the relevant API provider over HTTPS. The Extension does not inject scripts from external sources. All code runs locally within the browser's extension sandbox.</p>
+<h2>6. Your choices</h2>
+<ul>
+<li><strong>Turn it off.</strong> The master switch in the popup stops all processing. The "Truth check (experimental)" switch in Settings turns off the Truth check alone.</li>
+<li><strong>Use your own API key</strong> to keep page text off our servers.</li>
+<li><strong>Delete local data</strong> by clearing the cache in Settings, or by removing the Extension.</li>
+<li><strong>Ask us to delete a saved page result</strong> by writing to the address below with the page's address. Because saved results are not linked to a person, we cannot look them up by your name.</li>
+</ul>
 
-<h2>8. Children's Privacy</h2>
-<p>ContextFlow is not directed at children under 13. We do not knowingly collect data from children.</p>
+<h2>7. Security</h2>
+<p>Data is sent over HTTPS. Saved results can be read one page at a time by the Extension; they cannot be listed or changed from a browser. API keys you enter are stored in Chrome's storage and sent only to the provider you chose.</p>
 
-<h2>9. Changes to This Policy</h2>
-<p>We may update this Privacy Policy from time to time. Changes will be reflected in the "Last updated" date above. Continued use of the Extension after changes constitutes acceptance.</p>
+<h2>8. Children</h2>
+<p>ContextFlow is not directed at children under 13, and we do not knowingly collect data from children.</p>
 
-<div class="contact">
-  <h2 style="margin-top:0;">10. Contact</h2>
-  <p style="margin-bottom:0;">For privacy-related questions or data deletion requests, contact us at: <strong>privacy@contextflow.ai</strong></p>
+<h2>9. Changes</h2>
+<p>We may update this policy. Changes are shown by the "Last updated" date above.</p>
+
+<h2>10. Contact</h2>
+<p>For privacy questions or deletion requests: privacy@contextflow.ai</p>
 </div>
 
 </body>
