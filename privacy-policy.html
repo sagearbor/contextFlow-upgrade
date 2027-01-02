@@ -27,8 +27,8 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p><em>Last updated: November 2026</em></p>
-<p>ContextFlow ("the Extension") is a browser extension that reads web pages with AI to give summaries, comprehension quizzes and risk flags, and, as an experimental feature, checks statements on news articles and videos against web sources ("Truth check"). This policy explains what the Extension does with data.</p>
+<p><em>Last updated: January 2027</em></p>
+<p>ContextFlow ("the Extension") is a browser extension that reads web pages with AI to give summaries, comprehension quizzes and risk flags, and, as an experimental feature, checks statements on news articles and videos against web sources ("Truth check"). This policy explains what the Extension does with data. ContextFlow is also an Android app, which does the Truth check only. Section 11 says what the app does differently; the rest of this policy applies to it too.</p>
 
 <h2>1. What the Extension reads</h2>
 <ul>
@@ -89,6 +89,22 @@
 
 <h2>10. Contact</h2>
 <p>For privacy questions or deletion requests: privacy@contextflow.ai</p>
+
+<h2 id="android">11. The Android app</h2>
+<p>The app needs no account and no API key. You check a page by sharing it with the app, or, if you turn it on, with a bubble that appears on articles in Chrome.</p>
+<ul>
+<li><strong>When you check a page.</strong> The app loads the public page itself, in the background, and sends its text, address and title to our servers with a random install identifier, as described in section 2. For a video, it sends the captions. The websites it loads see a normal visit from your phone and may store cookies inside the app.</li>
+<li><strong>The accessibility service (optional).</strong> The bubble in Chrome needs Android's accessibility service. The app asks for your agreement first. It uses the service to read the address in Chrome's address bar, which app is in front while the bubble is showing and, if you agree, how far the page is scrolled. The last two stay on your phone and are not kept. The app reads nothing else through the service, and never taps or types for you.</li>
+<li><strong>Looking up saved results (can be turned off).</strong> On each article you open in Chrome, the app looks up whether someone has already checked it. It sends a short code made from the article's address to our database, which Google hosts. The code can show which public page you opened. No page text or install identifier goes with it, but the database's host sees your IP address. We keep no list of these look-ups. Front pages, videos, sign-in pages and addresses that look personal are not looked up.</li>
+<li><strong>Automatic checks (off unless you turn them on).</strong> If you choose this, articles you stay on in Chrome are checked without a tap, at most 10 a day. Their address and text are then sent to our servers.</li>
+<li><strong>Incognito tabs.</strong> The app cannot tell an incognito tab from a normal one, so look-ups and automatic checks work there too if they are on.</li>
+<li><strong>The YouTube app (optional).</strong> To show its bubble over the YouTube app without sharing, the app needs Android's notification access. It asks for your agreement first. It uses the access to read what the YouTube app is playing: title, channel, length and position. It does not read your notifications. When you tap the bubble, the app searches YouTube for that title and channel to find the video, and then checks it as if you had shared it. It keeps no list of what you watch.</li>
+<li><strong>Paid plans (optional).</strong> If you sign in to a plan, your email address, the code we email you and the app's random device number go to our server. The app keeps your email address and a sign-in key that lasts about 30 days, or until you sign out.</li>
+<li><strong>Promo codes (optional).</strong> If you enter a promo code, the code and the app's random device number go to our server, which keeps a record that this device used the code and until when it is valid. If you link the code to an email address, we also store that address with it, so that you can sign in on other devices.</li>
+<li><strong>What is left of your plan.</strong> With a paid plan or a promo code, the app asks our server how much of this month's allowance is left. It sends the device number and, if you are signed in, the sign-in key. No page goes with it.</li>
+<li><strong>What stays on your phone.</strong> Your settings, and the checks you save. They are not part of Android's backup. Removing the app deletes them.</li>
+<li><strong>Your choices.</strong> Each of these can be turned off in the app. With "Only pages I share", the app gives up the accessibility service.</li>
+</ul>
 </div>
 
 </body>
